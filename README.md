@@ -1,4 +1,4 @@
-# 🖐 Finger Counter — AI Hand Gesture Recognition (0–10)
+#  Finger Counter — AI Hand Gesture Recognition (0–10)
 
 Real-time finger number recognition using **MediaPipe** + **OpenCV**.  
 No model training required — works out of the box with your webcam.
